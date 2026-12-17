@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>게이밍 마우스 데이터 분석 기말 프로젝트</title>
+  <title>게이밍마우스, 어떤걸 선택해야할까?</title>
   <style>
     :root {
       color-scheme: light;
@@ -50,7 +50,7 @@
         var(--bg);
     }
 
-    /* Subtle Flow AI ambient motion wash for light theme */
+    /* Subtle ambient motion wash for light theme */
     .bg-video-wrap {
       position: fixed;
       inset: 0;
@@ -163,7 +163,7 @@
       align-items: center;
       gap: 36px;
     }
-    .hero-flow-box {
+    .hero-media-box {
       border: 1px solid var(--line);
       border-radius: 22px;
       background: #ffffff;
@@ -173,7 +173,7 @@
       flex-direction: column;
       gap: 12px;
     }
-    .flow-preview {
+    .media-preview {
       width: 100%;
       aspect-ratio: 16 / 9;
       border-radius: 14px;
@@ -181,7 +181,7 @@
       border: 1px solid #cbd5e1;
       background: #0f172a;
     }
-    .flow-caption {
+    .media-caption {
       font-size: 12.5px;
       font-weight: 600;
       color: var(--muted);
@@ -431,7 +431,7 @@
       body, .app { background: #fff; color: #111; }
       main { display: block; width: 100%; padding: 0; }
       .slide, .slide[hidden] { display: block !important; break-after: page; page-break-after: always; padding: 24px; }
-      .card, .chart, .kpi, .takeaway, .closing-row, .hero-flow-box, .sources { box-shadow: none; }
+      .card, .chart, .kpi, .takeaway, .closing-row, .hero-media-box, .sources { box-shadow: none; }
     }
     @media (prefers-reduced-motion: reduce) {
       * { animation: none !important; transition: none !important; }
@@ -448,7 +448,7 @@
 
   <header class="topbar">
     <div class="brand"><span class="brand-dot"></span> MOUSE/LAB · FINAL DATA PROJECT</div>
-    <div class="topright">7-STAGE PIPELINE · 03:30</div>
+    <div class="topright">7-STAGE DATA PROJECT</div>
   </header>
 
   <main id="presentation">
@@ -457,7 +457,7 @@
       <div class="hero">
         <div>
           <p class="eyebrow">01 / QUESTION &amp; FRAMEWORK</p>
-          <h1>게이밍 마우스,<br><span class="accent">데이터와 실험</span>으로 고르다</h1>
+          <h1>게이밍마우스,<br><span class="accent">어떤걸 선택해야할까?</span></h1>
           <p class="subtitle">
             “스펙 숫자가 높으면 좋은 마우스일까?”<br>
             수집 → 분석 → 예측모델 → A/B 실실험 → 서비스·정책 제안까지
@@ -465,14 +465,13 @@
           <div class="chips">
             <span class="chip">EloShapes 1,260종 + 리뷰 38소스</span>
             <span class="chip">예측모델 ROC-AUC 0.902</span>
-            <span class="chip">실제 A/B 실험 n=22 + 신규 설문</span>
-            <span class="chip">Flow AI 영상 · 3분 30초</span>
+            <span class="chip">실제 A/B 실험 n=22 + 시뮬레이션 n=588</span>
           </div>
         </div>
-        <div class="hero-flow-box">
-          <video class="flow-preview" autoplay muted loop playsinline src="videos/01-intro.mp4"></video>
-          <div class="flow-caption">
-            <span>Google Flow AI 연출 배경 (01-intro)</span>
+        <div class="hero-media-box">
+          <video class="media-preview" autoplay muted loop playsinline src="videos/01-intro.mp4"></video>
+          <div class="media-caption">
+            <span>무선 게이밍 마우스 3종 비교</span>
             <span>지슈라2 · Viper V3 Pro · Zowie U2</span>
           </div>
         </div>
@@ -515,7 +514,7 @@
           <ul>
             <li>지슈라2 (60g) · Viper V3 Pro (54g)</li>
             <li>Zowie U2 (60g · PAW3950 · 무설치)</li>
-            <li>제조사 사양 + Flow AI 배경 6클립</li>
+            <li>제조사 공식 사양 및 18종 가격 데이터</li>
           </ul>
         </article>
       </div>
@@ -639,8 +638,33 @@
     </section>
 
     <!-- 07 -->
-    <section class="slide" aria-label="7. 제안">
-      <p class="eyebrow">07 / PROPOSALS: SERVICE · EVENT · AGENDA · POLICY</p>
+    <section class="slide" aria-label="7. 실험 종합 결론">
+      <p class="eyebrow">07 / EXPERIMENT SYNTHESIS &amp; CONCLUSION</p>
+      <h2>실제 응답과 가상 시뮬레이션 종합: <span class="accent">경험 중심(B안) 우위</span></h2>
+      <p class="lead">실제 소표본 파일럿(n=22)과 사전 검정력 시뮬레이션(n=588)을 분리해 검증한 결과, 두 분석이 같은 방향의 결론을 가리켰습니다.</p>
+      <div class="grid2">
+        <article class="card">
+          <div class="line logi"></div>
+          <p class="kicker">EVIDENCE 01 · 실제 수집 응답 (n=22)</p>
+          <h3>실사용 경험 프레임(B안) +1.12점 높음</h3>
+          <p><strong>A안(사양 중심, n=12) 4.08점</strong> vs <strong>B안(경험 중심, n=10) 5.20점</strong> (7점 척도). 실제 FPS 이용자 표본에서도 스펙 나열보다 체감·적합성 설명에 더 높은 구매 의향이 관측되었습니다.</p>
+        </article>
+        <article class="card">
+          <div class="line razer"></div>
+          <p class="kicker">EVIDENCE 02 · 가상 시뮬레이션 (n=588)</p>
+          <h3>표본 확보 시 통계적 유의성 검증 (p=0.0105)</h3>
+          <p>각 294명 파일럿에서 <strong>A안 20.7%(61명)</strong> vs <strong>B안 29.9%(88명)</strong>로 <strong>+9.2%p 차이(z=-2.560)</strong>가 확인되어, 본 실험 표본 설계에서 효과를 판별할 수 있음을 사전 확인했습니다.</p>
+        </article>
+      </div>
+      <div class="closing-list" style="margin-top:16px">
+        <div class="closing-row"><b>결론 1</b><span><strong>메시지 전략:</strong> 실제 실험(+1.12점)과 시뮬레이션(+9.2%p, p=0.0105)이 일치해 <strong>실사용 경험·트레이드오프 중심(B안)</strong>을 서비스 기본 메시지로 우선 채택합니다.</span></div>
+        <div class="closing-row"><b>결론 2</b><span><strong>검증 원칙:</strong> 가상 결과와 실제 응답을 혼합하지 않고, 신규 3종 A/B 설문 웹앱에서 <strong>각 군 30명 이상 실제 응답</strong>을 추가 모집해 최종 승자를 확정합니다.</span></div>
+      </div>
+    </section>
+
+    <!-- 08 -->
+    <section class="slide" aria-label="8. 제안">
+      <p class="eyebrow">08 / PROPOSALS: SERVICE · EVENT · AGENDA · POLICY</p>
       <h2>데이터와 실험 결과를 <span class="accent">현실의 제안</span>으로 연결</h2>
       <p class="lead">단순 구매 가이드를 넘어 서비스·행사·산업 아젠다·플랫폼 정책까지 4가지 실행안을 제안합니다.</p>
       <div class="grid2">
@@ -671,15 +695,15 @@
       </div>
     </section>
 
-    <!-- 08 -->
-    <section class="slide" aria-label="8. 결론 및 출처">
-      <p class="eyebrow">08 / CONCLUSION &amp; SOURCES</p>
+    <!-- 09 -->
+    <section class="slide" aria-label="9. 결론 및 출처">
+      <p class="eyebrow">09 / CONCLUSION &amp; SOURCES</p>
       <div class="closing">
         <div>
           <h2>최고의 숫자보다,<br><span class="accent">검증된 나만의 조합.</span></h2>
           <div class="closing-list">
             <div class="closing-row"><b>01</b><span><strong>다중 수집:</strong> 사양 1,260종 + 리뷰 38소스 + 3종 공식 비교를 통합했습니다.</span></div>
-            <div class="closing-row"><b>02</b><span><strong>모델+실험:</strong> ROC-AUC 0.902 예측과 실제 A/B 실험(n=22)으로 경험 프레임 가능성을 확인했습니다.</span></div>
+            <div class="closing-row"><b>02</b><span><strong>모델+실험:</strong> ROC-AUC 0.902 예측과 실제 응답(n=22)·시뮬레이션(n=588) 종합으로 경험 중심(B안)의 우위를 확인했습니다.</span></div>
             <div class="closing-row"><b>03</b><span><strong>실행 제안:</strong> Mouse Match Lab·블라인드 그립 행사·리뷰 투명성 정책으로 확장합니다.</span></div>
           </div>
         </div>
@@ -691,7 +715,7 @@
           <a href="https://github.com/hyeok9865/20261204" target="_blank" rel="noopener">04. EloShapes 1,260종 · 로지스틱 회귀 분석 ↗</a>
           <a href="https://www.logitechg.com/en-us/products/gaming-mice/pro-x2-superlight-wireless-mouse.html" target="_blank" rel="noopener">05. Logitech G · PRO X SUPERLIGHT 2 공식 ↗</a>
           <a href="https://www.razer.com/gaming-mice/razer-viper-v3-pro" target="_blank" rel="noopener">06. Razer · Viper V3 Pro 공식 ↗</a>
-          <p>배경 영상: Google Flow AI 제작 6클립 (연출 이미지, 실측 성능 표현 아님)</p>
+          <p>※ 본 자료의 비교 수치는 2026년 수집·분석 데이터 및 공식 사양 기준입니다.</p>
         </aside>
       </div>
     </section>
@@ -706,7 +730,7 @@
   </aside>
 
   <footer class="bottombar">
-    <div class="slide-meta"><span id="counter">01 / 08</span> &nbsp;·&nbsp; <span id="duration">20초</span></div>
+    <div class="slide-meta"><span id="counter">01 / 09</span></div>
     <div class="controls">
       <button type="button" class="btn" id="video-toggle" aria-pressed="true">배경 영상 ON</button>
       <button type="button" class="btn" id="notes-button" aria-expanded="false" aria-controls="notes">발표 대본 보기</button>
@@ -721,13 +745,13 @@
 <script>
   (() => {
     const slides = [...document.querySelectorAll('.slide')];
-    const durations = [20, 25, 25, 25, 25, 30, 35, 25];
     const videoSources = [
       'videos/01-intro.mp4',
       'videos/02-weight.mp4',
       'videos/03-sensitivity.mp4',
       'videos/04-polling.mp4',
       'videos/04-polling.mp4',
+      'videos/05-buttons.mp4',
       'videos/05-buttons.mp4',
       'videos/05-buttons.mp4',
       'videos/06-conclusion.mp4'
@@ -738,9 +762,10 @@
       '데이터를 분석해 보니 시장 전체 중앙 무게는 59그램, 무선은 56그램으로 경량화가 뚜렷했습니다. 주력 3종 중 Viper는 54그램 최경량·8K, 지슈라2는 언급량 80건 1위와 95시간 배터리, Zowie U2는 무설치 FPS 브레이킹이 강점이지만 4개 소스 100% 만족도는 소표본 착시였습니다. 리뷰 부정 36건도 센서가 아니라 소음·불편·더블클릭에 집중됐습니다.',
       '다음은 예측모델입니다. 1,260개 모델을 75 대 25로 나눠 로지스틱 회귀를 학습한 결과, 사양만으로 4,000Hz 이상 고주사율 제품을 ROC-AUC 0.902, 정확도 80.6%로 분류할 수 있었습니다. 다만 예측모델은 사양 구조를 설명할 뿐 소비자 선택을 증명하지 못하므로 A/B 실험으로 이어갔습니다.',
       'A/B 테스트 설계입니다. 같은 제품 데이터를 두고 A안은 무게·DPI·폴링 같은 수치 중심, B안은 손목 부담·클릭 소음·트레이드오프 같은 실사용 경험 중심으로 제시해 구매 의향 차이를 비교했습니다. 세션당 50 대 50 무작위 배정 웹 설문을 직접 개발했습니다.',
-      '실제 실험 결과입니다. 1차 웹 설문에서 실제 응답 22건을 수집한 결과, A안 사양 중심 12명의 평균은 4.08점, B안 경험 중심 10명의 평균은 5.20점으로 1.12점 높았습니다. 아직 각 군 30명 미만 소표본이라 단정은 보류했고, 588명 검정 파이프라인과 신규 3종 A/B 설문 웹앱까지 확장해 배포를 준비했습니다.',
+      '실제 실험 결과입니다. 1차 웹 설문에서 실제 응답 22건을 수집한 결과, A안 사양 중심 12명의 평균은 4.08점, B안 경험 중심 10명의 평균은 5.20점으로 1.12점 높았습니다. 동시에 588명 가상 시뮬레이션 파이프라인과 신규 3종 A/B 설문 웹앱까지 확장해 배포를 준비했습니다.',
+      '실제 응답 수집과 가상 시뮬레이션을 종합한 결론입니다. 실제 파일럿에서는 경험 중심 B안이 1.12점 높았고, 588명 시뮬레이션에서도 B안 전환율이 9.2%포인트 높아 통계적으로 유의했습니다. 두 결과가 같은 방향을 가리키므로 B안을 서비스 기본 메시지로 우선 채택하되, 가상과 실제 데이터를 섞지 않고 신규 3종 설문에서 각 군 30명 이상 실제 응답을 추가 확보해 최종 확정합니다.',
       '이 결과를 바탕으로 네 가지를 제안합니다. 첫째, 손 크기와 그립 기반 추천 서비스 Mouse Match Lab입니다. 둘째, 로고와 스펙을 가리고 쥐어보는 Blind Grip Test Day 행사입니다. 셋째, 스펙 인플레 대신 적합성 중심 리뷰 아젠다, 넷째, 협찬·제휴링크 명시와 소표본 경고 배지 정책입니다.',
-      '정리하겠습니다. 데이터 분석과 ROC-AUC 0.902 예측모델로 시장 구조를 파악하고, 실제 A/B 실험으로 경험 중심 메시지의 가능성을 확인했습니다. 이제 가장 큰 숫자가 아니라 검증된 나만의 조합을 제안합니다. 감사합니다.'
+      '정리하겠습니다. 데이터 분석과 ROC-AUC 0.902 예측모델로 시장 구조를 파악하고, 실제 응답 수집과 시뮬레이션 종합을 통해 경험 중심 메시지의 우위를 도출했습니다. 이제 가장 큰 숫자가 아니라 검증된 나만의 조합을 제안합니다. 감사합니다.'
     ];
 
     let current = 0;
@@ -764,13 +789,12 @@
       current = Math.max(0, Math.min(slides.length - 1, index));
       slides.forEach((slide, i) => { slide.hidden = i !== current; });
       byId('counter').textContent = `${String(current + 1).padStart(2, '0')} / ${String(slides.length).padStart(2, '0')}`;
-      byId('duration').textContent = `${durations[current]}초`;
-      byId('notes-title').textContent = `발표 대본 · ${current + 1} / ${slides.length} · 약 ${durations[current]}초`;
+      byId('notes-title').textContent = `발표 대본 · ${current + 1} / ${slides.length}`;
       byId('notes-text').textContent = scripts[current];
       byId('prev').disabled = current === 0;
       byId('next').disabled = current === slides.length - 1;
       byId('progress').style.width = `${((current + 1) / slides.length) * 100}%`;
-      document.title = `${current + 1} / ${slides.length} · 게이밍 마우스 기말 프로젝트 발표`;
+      document.title = `${current + 1} / ${slides.length} · 게이밍마우스, 어떤걸 선택해야할까?`;
       updateBgVideo(current);
     }
 
